@@ -1,2 +1,0 @@
-cd agile-tracker
-python -m streamlit run app.py
